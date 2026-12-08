@@ -146,8 +146,8 @@ Open the notebook in Colab and run all cells. If `train.csv` isn't found, the no
 
 ### Option 2: Locally
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/<rawaneldefrawy>/<road-accident-severity-prediction>.git
+cd <road-accident-severity-prediction>
 pip install -r requirements.txt
 # put train.csv in this folder
 jupyter notebook Road_Traffic_Accident_Modeling.ipynb
