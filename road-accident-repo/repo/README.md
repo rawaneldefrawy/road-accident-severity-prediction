@@ -50,7 +50,7 @@ All models are trained on the same stratified training split and evaluated on th
 | Serious Injury | 1,046 | 12.74% |
 | Fatal injury | 82 | **1.00%** |
 
-![Class distribution](images/eda_class_distribution.png)
+![Class distribution](images/class_distribution.png)
 
 > ⚠️ The dataset file (`train.csv`) is not included in this repository. Place it in the project's root folder before running the notebook.
 
